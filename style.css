@@ -1,0 +1,73 @@
+@font-face {
+    font-family: 'Sonic';
+    src: url('fonts/NiseSegaSonic.TTF') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+@font-face {
+    font-family: 'Pixel';
+    src: url('fonts/doon-elevator-led.otf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+* {margin: 0;}
+body {
+    font-family: 'Sonic', sans-serif;
+    overflow: hidden;
+    color: red;
+}
+.contenedor {
+    display: grid;
+    width: 100vw;
+    height: 100vh;
+    background-color: black;
+    padding: 10px;
+    grid-template-rows: 75px 3px 1fr 3px 75px;
+    grid-template-columns: 1fr;
+}
+.lineasEmergenciaDerecha {
+    animation: desplazarDerecha 7.5s linear infinite;
+    font-size: 5rem;
+}
+.linea{
+    width: 100vw;
+    height: 3px;
+    display: block;
+    background-color: red;
+}
+@keyframes desplazarDerecha {
+    0% {transform: translateX(-100%);}
+    100% {transform: translateX(150%);}
+}
+.lineasEmergenciaIzquierda {
+    animation: desplazarIzquierda 7.5s linear infinite;
+    font-size: 5rem;
+}
+@keyframes desplazarIzquierda {
+    0% {transform: translateX(150%);}
+    100% {transform: translateX(-100%);}
+}
+.info{
+    margin: auto auto;
+    letter-spacing: 2px;
+}
+.info a{
+    text-decoration: none;
+    color: red;
+    transition: 0.3s;
+
+}
+.info a:hover{
+    color: pink;
+}
+.info h5{
+    margin: 5px;
+}
+.info__eggman{
+    transition: 0.3s;
+    margin-top: 10px;
+}
+.info__eggman:hover{
+    color: pink;
+    cursor: pointer;
+}
