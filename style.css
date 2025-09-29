@@ -10,10 +10,12 @@
     font-weight: normal;
     font-style: normal;
 }
-* {margin: 0;}
+* {
+  margin: 0;
+  padding: 0;
+}
 body {
     font-family: 'Sonic', sans-serif;
-    overflow: hidden;
     color: red;
 }
 .contenedor {
@@ -21,9 +23,9 @@ body {
     width: 100vw;
     height: 100vh;
     background-color: black;
-    padding: 10px;
     grid-template-rows: 75px 3px 1fr 3px 75px;
     grid-template-columns: 1fr;
+    overflow: hidden;
 }
 .lineasEmergenciaDerecha {
     animation: desplazarDerecha 7.5s linear infinite;
@@ -70,4 +72,13 @@ body {
 .info__eggman:hover{
     color: pink;
     cursor: pointer;
+}
+@media (max-width: 600px) {
+    .info h1{   
+        width: 400px;
+        font-size: 1.5rem;
+    }
+    .info{
+        margin: auto 10px;
+    }
 }
